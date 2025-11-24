@@ -1,0 +1,64 @@
+# Gradle
+.gradle/
+build/
+out/
+bin/
+
+# Gradle wrapper (keep gradlew and gradlew.bat, but ignore the jar)
+gradle/wrapper/gradle-wrapper.jar
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Eclipse
+.classpath
+.project
+.settings/
+
+# VSCode
+.vscode/
+
+# Fabric/Loom caches
+.fabric/
+run/
+.cache/
+
+# Minecraft run directories
+runs/
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+
+# Compiled class files
+*.class
+
+# Package Files
+*.jar
+*.war
+*.nar
+*.ear
+*.zip
+*.tar.gz
+*.rar
+
+# Exclude the final mod JAR from being ignored (optional - uncomment if you want to commit built JARs)
+# !build/libs/*.jar
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+*~
+
+# Fabric development
+remappedSrc/

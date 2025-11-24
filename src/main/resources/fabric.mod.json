@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "id": "minecraft-hacks",
+  "version": "${version}",
+  "name": "Minecraft Hacks",
+  "description": "Custom mods for fun Minecraft gameplay",
+  "authors": [
+    "Brad"
+  ],
+  "contact": {},
+  "license": "MIT",
+  "icon": "assets/minecraft-hacks/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.example.minecrafthacks.MinecraftHacks"
+    ],
+    "client": [
+      "com.example.minecrafthacks.client.MinecraftHacksClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "minecraft-hacks:block/turret_block"
+    }
+  }
+}

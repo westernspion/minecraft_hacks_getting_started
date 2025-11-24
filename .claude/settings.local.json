@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(javac:*)",
+      "Bash(curl:*)",
+      "Bash(powershell -Command \"Expand-Archive -Path gradle.zip -DestinationPath . -Force\")",
+      "Bash(del gradle.zip)",
+      "Bash(gradlew.bat build:*)",
+      "Bash(./gradlew.bat build:*)",
+      "Bash(./gradlew.bat copyToMods:*)",
+      "Bash(cat:*)",
+      "Bash(where:*)",
+      "Bash(powershell -ExecutionPolicy Bypass -Command:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
